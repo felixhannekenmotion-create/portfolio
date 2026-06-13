@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Felix Hanneken — Motion Design</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0a0a0a;
+      color: #f0f0f0;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 24px 60px;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+    }
+
+    header p {
+      margin-top: 14px;
+      font-size: 1.1rem;
+      color: #888;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+    }
+
+    .divider {
+      width: 40px;
+      height: 2px;
+      background: #ffffff;
+      margin: 28px auto 0;
+      opacity: 0.15;
+    }
+
+    .tagline {
+      text-align: center;
+      padding: 0 24px 72px;
+      font-size: 1.05rem;
+      color: #aaa;
+      max-width: 560px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    .card {
+      background: #141414;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #222;
+      transition: border-color 0.2s;
+    }
+
+    .card:hover {
+      border-color: #444;
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 177.78%; /* 9:16 */
+      background: #0f0f0f;
+    }
+
+    .video-wrapper video {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-body h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .card-body p {
+      font-size: 0.82rem;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: #1e1e1e;
+      color: #888;
+      border: 1px solid #2a2a2a;
+      border-radius: 4px;
+      padding: 3px 8px;
+      margin-top: 10px;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 0 24px 100px;
+    }
+
+    .cta h2 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 14px;
+    }
+
+    .cta p {
+      color: #888;
+      margin-bottom: 32px;
+      font-size: 0.95rem;
+    }
+
+    .cta a {
+      display: inline-block;
+      background: #fff;
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 14px 32px;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+      transition: opacity 0.2s;
+    }
+
+    .cta a:hover { opacity: 0.85; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.78rem;
+      color: #333;
+      border-top: 1px solid #1a1a1a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Felix Hanneken</h1>
+    <p>Motion Design · Product Videos</p>
+    <div class="divider"></div>
+  </header>
+
+  <p class="tagline">
+    Ich erstelle kurze, hochwertige Motion-Design-Videos, die Produkte in Szene setzen
+    und Kaufentscheidungen beschleunigen.
+  </p>
+
+  <div class="grid">
+
+    <!-- VIDEO 1: APEX Sneaker -->
+    <div class="card">
+      <div class="video-wrapper">
+        <video controls loop playsinline poster="https://d8j0ntlcm91z4.cloudfront.net/user_3CZHzL6LVSBfGyEsQGjl4DzbCEf/hf_20260612_222048_ba09fd48-d13e-43a4-abb9-097bd5fe10fb.png">
+          <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3CZHzL6LVSBfGyEsQGjl4DzbCEf/hf_20260612_225009_c9235255-35a7-4802-bca6-2782469ce902.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="card-body">
+        <h3>APEX — Sneaker Ad</h3>
+        <p>Dynamische Produktpräsentation für eine Sneaker-Brand.</p>
+        <span class="badge">Motion Design</span>
+      </div>
+    </div>
+
+    <!-- VIDEO 2: PURA Skincare -->
+    <div class="card">
+      <div class="video-wrapper">
+        <video controls loop playsinline poster="https://d8j0ntlcm91z4.cloudfront.net/user_3CZHzL6LVSBfGyEsQGjl4DzbCEf/hf_20260613_104556_dc4fec37-f93a-41cf-b077-71abedf6f0bb.png">
+          <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3CZHzL6LVSBfGyEsQGjl4DzbCEf/hf_20260613_111119_971de0b1-cdd6-469a-86a4-4d337bbe959e.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="card-body">
+        <h3>PURA — Skincare Ad</h3>
+        <p>Elegantes Parfum-Spot-Feeling für eine Kosmetik-Brand.</p>
+        <span class="badge">Cinematic</span>
+      </div>
+    </div>
+
+    <!-- VIDEO 3: VEXO Fitness Tracker -->
+    <div class="card">
+      <div class="video-wrapper">
+        <video controls loop playsinline poster="https://d8j0ntlcm91z4.cloudfront.net/user_3CZHzL6LVSBfGyEsQGjl4DzbCEf/hf_20260613_112602_2d78c84d-2495-4a8d-9ebf-36e52fda6a96.png">
+          <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3CZHzL6LVSBfGyEsQGjl4DzbCEf/hf_20260613_113442_f1daee71-fa5e-4c2c-a215-627b520fb69d.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="card-body">
+        <h3>VEXO — Fitness Tracker Ad</h3>
+        <p>Klassische Premium-Ästhetik für ein Tech-Wearable.</p>
+        <span class="badge">Classic Motion</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cta">
+    <h2>Interesse an einem Video für Ihr Produkt?</h2>
+    <p>Ich erstelle ein erstes Konzept — kostenlos und unverbindlich.</p>
+    <!-- Ersetze die E-Mail-Adresse hier -->
+    <a href="mailto:felix@felixmotion.de">Jetzt anfragen</a>
+  </div>
+
+  <footer>
+    &copy; 2026 Felix Hanneken · Motion Design
+  </footer>
+
+</body>
+</html>
